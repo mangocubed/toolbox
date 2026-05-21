@@ -11,7 +11,7 @@ async-graphql = { version = "8.0.0-rc.4", features = [
 ], optional = true }
 axum = { version = "0.8", optional = true }
 axum-extra = { version = "0.12", features = ["typed-header"], optional = true }
-cached = { version = "0.59", features = [
+cached = { version = "1.0", features = [
     "async",
     "redis_store",
     "redis_tokio",
